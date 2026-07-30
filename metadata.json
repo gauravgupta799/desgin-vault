@@ -1,0 +1,6 @@
+{
+  "name": "Design Vault",
+  "description": "A dark modern design inspiration library and reference tool inspired by Mobbin, Linear, and Vercel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
